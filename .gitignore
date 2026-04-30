@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.ckpt
+*.pkl
+*.hdf5
+.DS_Store
+*.egg-info/
+wandb/
+dataset/
